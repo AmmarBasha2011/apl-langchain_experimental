@@ -1,20 +1,20 @@
 {
-  "name": "langchain_experimental",
-  "package": "langchain-experimental",
-  "version": "1.0.0",
-  "title": "مكتبة langchain_experimental — مكتبة langchain_experimental للغة APL للغة APL",
-  "description": "مكتبة langchain_experimental للغة APL. كلمات عربية للغة APL تلف حزمة langchain_experimental.",
-  "entry": "langchain_experimental_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "langchain-experimental"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "langchain_experimental"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-langchain_experimental"
+ "name": "langchain_experimental",
+ "package": "langchain-experimental",
+ "version": "1.0.0",
+ "title": "مكتبة langchain_experimental للغة APL",
+ "description": "مكتبة langchain_experimental للغة APL. كلمات عربية للغة APL تلف حزمة langchain_experimental.",
+ "entry": "langchain_experimental_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "langchain-experimental"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "langchain_experimental"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-langchain_experimental"
 }
